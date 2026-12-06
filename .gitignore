@@ -1,0 +1,18 @@
+# compiled binaries
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+
+# build artifacts
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# editor clutter
+.vscode/
+*.swp
+*~
