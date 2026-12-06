@@ -237,7 +237,7 @@ int main(int argc, wchar_t* argv[]) {
         0xC3   // RET
     };
 
-    DWORD dwPid = GetPidByName(L"notepad.exe");
+    DWORD dwPid = GetPidByName(argv[1]);
     if (!dwPid) return 1;
 
     printf("\n");
